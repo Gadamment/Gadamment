@@ -6,15 +6,23 @@ Cuido da ideia, das regras, dos testes no celular e da conversa com quem vai usa
 
 ## Projeto em destaque
 
-### Agendamento da limpeza de fossa
+### [Agendamento da limpeza de fossa](https://github.com/Gadamment/limpeza-fossa-vitrine)
 
 O cidadão pede a limpeza pelo celular ou no balcão e recebe na hora o protocolo e a data. O responsável pelo caminhão registra cada atendimento no celular, com foto.
 
 - Escolhe a data sozinho, respeitando vagas, prazo e feriados
 - Reconhece o mesmo imóvel escrito de jeitos diferentes
-- Funciona com Google Planilhas e Apps Script, sem servidor nem mensalidade
+- Funciona com Google Planilhas e Apps Script, sem servidor próprio nem mensalidade
 
-**Situação:** instalado e testado. O uso começa em 2027.
+<p>
+  <a href="https://github.com/Gadamment/limpeza-fossa-vitrine"><img src="https://raw.githubusercontent.com/Gadamment/limpeza-fossa-vitrine/main/imagens/conferencia.png" width="30%" alt="Conferência dos dados do pedido, no celular do cidadão"></a>
+  <a href="https://github.com/Gadamment/limpeza-fossa-vitrine"><img src="https://raw.githubusercontent.com/Gadamment/limpeza-fossa-vitrine/main/imagens/pedido-pronto.png" width="30%" alt="Pedido registrado, com protocolo e data da limpeza"></a>
+  <a href="https://github.com/Gadamment/limpeza-fossa-vitrine"><img src="https://raw.githubusercontent.com/Gadamment/limpeza-fossa-vitrine/main/imagens/rota-responsavel.png" width="30%" alt="Rota do dia no celular do responsável pelo caminhão"></a>
+</p>
+
+**Situação:** instalado e testado. O uso começa em 2027. As imagens têm dados inventados.
+
+**[Ver a apresentação completa →](https://github.com/Gadamment/limpeza-fossa-vitrine)**
 
 ## Como trabalho
 
